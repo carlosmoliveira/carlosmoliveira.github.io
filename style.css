@@ -59,7 +59,7 @@ details[open] summary::after { transform: translateY(0.08rem) rotate(225deg); }
 details p { padding: 0.5rem 0 0.4rem; }
 details::details-content { height: 0; overflow: clip; opacity: 0; transition: height 0.3s ease, opacity 0.3s ease, content-visibility 0.3s allow-discrete; }
 details[open]::details-content { height: auto; opacity: 1; }
-footer { padding: 4.5rem 0 3.5rem; color: var(--muted); font-size: 1rem; }
+main { padding-bottom: 5rem; }
 
 @media (max-width: 68rem) { .page { column-gap: 3rem; padding: 0 2rem; } }
 
@@ -85,4 +85,4 @@ footer { padding: 4.5rem 0 3.5rem; color: var(--muted); font-size: 1rem; }
   *, ::details-content { transition: none !important; }
   @view-transition { navigation: none; }
 }
-@media print { .page { display: block; } .panel { position: static; } nav, footer { display: none; } }
+@media print { .page { display: block; } .panel { position: static; } nav { display: none; } }
