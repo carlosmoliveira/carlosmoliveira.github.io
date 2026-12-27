@@ -1,6 +1,7 @@
 @font-face { font-family: "Alegreya"; src: url(fonts/Alegreya-Medium.woff) format("woff"); font-weight: 500; font-style: normal; font-display: swap; }
 @font-face { font-family: "Alegreya Sans"; src: url(fonts/AlegreyaSans-Regular.woff) format("woff"); font-weight: 400; font-style: normal; font-display: swap; }
 @font-face { font-family: "Alegreya Sans"; src: url(fonts/AlegreyaSans-Italic.woff) format("woff"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Alegreya Sans"; src: url(fonts/AlegreyaSans-MediumItalic.woff) format("woff"); font-weight: 500; font-style: italic; font-display: swap; }
 @font-face { font-family: "Alegreya Sans"; src: url(fonts/AlegreyaSans-Medium.woff) format("woff"); font-weight: 500; font-style: normal; font-display: swap; }
 
 :root {
@@ -47,7 +48,10 @@ h3 a::after { content: ""; display: inline-block; width: 0.42em; height: 0.42em;
 h1.title ~ section h3 { font-size: 1.0625rem; }
 .entries li + li { margin-top: 1rem; }
 h1.title ~ section li + li { margin-top: 0.625rem; }
+.venue { margin-top: 0.125rem; }
+.venue cite { font-weight: 500; }
 .meta { margin-top: 0.125rem; color: var(--muted); font-size: 1rem; }
+.venue + .meta { margin-top: 0; }
 h1.title ~ section .meta { margin-top: 0; }
 .files { display: flex; flex-wrap: wrap; gap: 0.375rem 0.5rem; margin-top: 0.3125rem; }
 .files:has(+ details) { float: left; margin-right: 0.875rem; }
