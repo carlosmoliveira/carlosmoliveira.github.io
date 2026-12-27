@@ -49,7 +49,13 @@ h1.title ~ section h3 { font-size: 1.0625rem; }
 h1.title ~ section li + li { margin-top: 0.625rem; }
 .meta { margin-top: 0.125rem; color: var(--muted); font-size: 1rem; }
 h1.title ~ section .meta { margin-top: 0; }
+.files { display: flex; flex-wrap: wrap; gap: 0.375rem 0.5rem; margin-top: 0.3125rem; }
+.files:has(+ details) { float: left; margin-right: 0.875rem; }
+.pdf { padding: 0 0.5rem; border: 1px solid #b7c3e0; border-radius: 3px; color: var(--blue); font-size: 0.875rem; line-height: 1.3125rem; text-decoration: none; transition: background 0.15s; }
+.pdf:hover { background: #eef2fb; }
 details { margin-top: 0.125rem; font-size: 1rem; }
+.files + details { margin-top: 0.3125rem; }
+details p { clear: both; }
 summary { display: inline-flex; align-items: center; gap: 0.45rem; color: var(--blue); cursor: pointer; list-style: none; }
 summary::-webkit-details-marker { display: none; }
 summary::after { content: ""; width: 0.38rem; height: 0.38rem; border: solid currentColor; border-width: 0 1.4px 1.4px 0; transform: translateY(-0.1rem) rotate(45deg); transition: transform 0.25s; }
